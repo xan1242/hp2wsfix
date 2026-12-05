@@ -1,3 +1,21 @@
+# PROJECT ARCHIVAL
+
+This project has paused development indefinitely (due to a lack of time) and during that pause, the landscape of modding has drastically changed.
+
+At the time of release, this code was serviceable. However, my own coding standards have massively improved and I no longer consider this acceptable. 
+
+Should anyone be interested on working on a newer version of this; Please only use this as a starting point and not as a basis. It is very crude, only works with one version of the game and is relatively unstable. It needs a complete rewrite with sigscanning and better coding practices.
+
+Personally, I no longer have any interest in working on anything related to NFS Hot Pursuit 2 Seattle (at least at the time of writing this is the case, it may change in the future).
+
+---
+---
+---
+---
+---
+---
+---
+
 # HP2WSFix
 A rudimentary widescreen fix for Need for Speed: Hot Pursuit 2 on PC
 
@@ -6,7 +24,7 @@ A rudimentary widescreen fix for Need for Speed: Hot Pursuit 2 on PC
 - Fixes ingame and FrontEnd resolution (permanently disables resolution limiting)
 - FrontEnd element position scaling (or centering to 4:3)
 - Configure and increase the memory allocations (e.g. for the render class (CLASS_RENDER) - this fixes higher poly models from crashing the game (e.g. car mods))
-- d3d8to9 automatically enabled with the Ultimate ASI Loader (release binaries only)
+- d3d8to9 automatically enabled with the ASI Loader (release binaries only)
 - Reroute the save directory
 - Ingame resolution changes are currently buggy (have to enter a race then exit or restart the game)
 - Needs detail polish (multiplayer server browser, some menus not centered, etc.)
@@ -34,10 +52,6 @@ You should be able to download the files necessary in the Releases tab.
 
 Wine WILL throw exceptions for a pagefault at 0x5380e6, however, you can close Wine's exception handler and continue playing the game.
 This is due to the game having its own exception handler and Wine doesn't like that at all...
-
-# Credits
-- ThirteenAG - for the injector, inireader and the Ultimate ASI Loader.
-- EA Canada - the game code itself
 
 # Screenshots
 ## Standard widescreen (1280x720)
